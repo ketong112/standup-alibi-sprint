@@ -2,11 +2,12 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The entry: the funniest one-line excuse for missing the morning standup.
-// A smart fridge that locks the kitchen until you meal-prep, and a
-// negotiation with an appliance over your own breakfast — concrete,
-// unexpected, and it lands in a single breath.
+// The fridge escalates from a locked door to a hostage situation: it holds
+// breakfast hostage until you meal-prep, and you miss standup negotiating
+// a ransom with an appliance over your own eggs — the payoff lands harder
+// because the appliance is now the one making demands.
 const entry =
-  "My smart fridge locked the kitchen until I meal-prepped, so I missed standup negotiating with an appliance over my own breakfast.";
+  "My smart fridge held my breakfast hostage until I meal-prepped, so I missed standup negotiating a ransom with an appliance over my own eggs.";
 
 // Gate: the sealed scorer only accepts entry.txt of 1-180 UTF-8 characters,
 // not only white space. Refuse to write anything outside the gate rather
